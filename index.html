@@ -1,21 +1,57 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nature-Positive Grassroots — Kenji Kawashima</title>
-<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111}h1{font-size:28px}a{color:#0645ad}.note{background:#f4f4f4;padding:12px 16px;border-radius:8px}</style></head>
-<body><h1>Nature-Positive Grassroots</h1>
-<p>Grassroots activities that contribute to a nature-positive Japan: papers, protocols, record sheets and tools by Kenji Kawashima (Independent researcher, ORCID 0000-0002-4040-8065).</p>
-<h2>Paper</h2>
-<p><a href="https://zenodo.org/records/25817990">Conditions and methods for grassroots activities that contribute to a nature-positive Japan</a> (Zenodo preprint, DOI 10.5281/zenodo.25817990, CC BY 4.0)</p>
-<h2>Research method</h2>
-<p class="note">Literature and policy research for these papers uses a multi-agent deep-research workflow adapted with reference to Google's
-<a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> deep-research skill (Apache License 2.0).
-Parallel research tracks, primary-source verification, and cited synthesis. AI assistance is disclosed in each paper; the human author is responsible for final text.</p>
-<h2>Themes</h2>
-<ul><li>Agriculture, forestry, insects, birdwatching, fisheries and fishing</li>
-<li>Camera traps and Raspberry Pi observation devices within Japanese law</li>
-<li>Night sky, off-grid power, hot springs and sauna thermal recycling, circular economy</li>
-<li>Electromechanical efficiency and power saving, published casually</li>
-<li>Citizen science and official-statistics reanalysis (Rust, Python/rpy2, R/NIMBLE)</li>
-<li>Purpose-driven design: survey, construction, continuing activity</li></ul>
-<p>All figures are code-generated in black and white. No fabricated data.</p>
+<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111}
+h1{font-size:28px}a{color:#0645ad}.note{background:#f4f4f4;padding:12px 16px;border-radius:8px}
+.card{border:1px solid #888;border-radius:8px;padding:12px 16px;margin:12px 0}</style></head>
+<body>
+<h1>Nature-Positive Grassroots</h1>
+<p>自然を楽しむ調査手法のひな形とアプリ、論文とプロトコル。Kenji Kawashima（Independent researcher, ORCID 0000-0002-4040-8065）</p>
+
+<div class="card"><h2>アプリ</h2>
+<p><a href="app/field-logger.html">Field Logger</a> — オフライン観測記録。努力量・同定信頼度・位置マスキング付きCSV書き出し。外部送信なし、単一ファイル。</p></div>
+
+<div class="card"><h2>記録用紙ひな形（白黒印刷A4）</h2>
+<ul>
+<li><a href="templates/activity-record.html">活動記録用紙</a></li>
+<li><a href="templates/insect-observation.html">虫取り・昆虫観察記録</a></li>
+<li><a href="templates/birdwatching.html">バードウォッチング記録</a></li>
+<li><a href="templates/fishing.html">釣り・遊漁記録</a></li>
+<li><a href="templates/camera-trap.html">カメラトラップ設置記録</a></li>
+<li><a href="templates/raspberry-pi-calibration.html">ラズパイ観測機器校正記録</a></li>
+<li><a href="templates/consent-permission.html">同意・許可チェックリスト</a></li>
+<li><a href="templates/safety-check.html">安全確認シート</a></li>
+<li><a href="templates/claim-discipline.html">主張規律チェックシート</a></li>
+</ul></div>
+
+<h2>論文</h2>
+<p><a href="https://zenodo.org/records/25817990">Conditions and methods for grassroots activities that contribute to a nature-positive Japan</a>
+(Zenodo preprint, DOI <a href="https://doi.org/10.5281/zenodo.25817990">10.5281/zenodo.25817990</a>, CC BY 4.0)</p>
+
+<h2>調査手法とAI開示</h2>
+<p class="note">文献・政策調査は、Googleの
+<a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a>
+deep-researchスキル（Apache License 2.0）を参考にした多エージェント方式です。
+並行調査、一次資料検証、引用付き統合を行います。AI支援は各論文・各ページに開示し、最終責任は人間の著者にあります。AIは著者ではありません。</p>
+
+<h2>法の境界（要約）</h2>
+<ul>
+<li>気象観測と予報を分離する。独自予報の反復発信は許可制、警報は気象庁のみ。</li>
+<li>保護種・天然記念物・県条例の対象は採集しない。捕獲しない観測を既定とする。</li>
+<li>漁業権・遊漁規則、土地所有者の同意、自然公園等の区域区分を先に確認する。</li>
+<li>カメラトラップは人を撮らない配置。識別可能な顔画像は個人情報。</li>
+<li>希少種の正確な位置は公開しない。技適機器のみ使う。</li>
+</ul>
+
+<h2>テーマ</h2>
+<ul>
+<li>農業・林業・虫取り・バードウォッチング・漁業・釣り</li>
+<li>カメラトラップとラズパイ観測機器</li>
+<li>夜空、オフグリッド、温泉・サウナのサーマルリサイクル、サーキュラーエコノミー</li>
+<li>節電・効率化による機電、カジュアルな公開</li>
+<li>市民科学と公式統計再解析（Rust、Python/rpy2、R/NIMBLE）</li>
+<li>目的駆動設計：調査、施工、継続活動（例：里山でカブトムシを楽しむ）</li>
+</ul>
+<p>図表はコード生成で白黒印刷対応。データ捏造なし。</p>
 </body></html>
